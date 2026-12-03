@@ -1,9 +1,7 @@
 <!--
   Portfolio README for HPRINCE80
   Rainbow theme. snake.yml + metrics.yml remain untouched (snake markers kept below).
-  Placeholders inside <!-- TODO --> comments: fill them in, then remove the comment tags.
--->
-
+  Placeholders inside <!-- TODO --> 
 <div align="center">
   <img src="https://i.imgur.com/1ZvVkDc.gif" alt="Banner" width="100%" />
 
@@ -123,7 +121,7 @@ I build full-stack apps end to end: auth, real-time sync, LLM calls, Docker, and
 <!--START_SECTION:snake-->
 <img src="https://raw.githubusercontent.com/HPRINCE80/HPRINCE80/output/snake.svg" alt="Contribution snake" />
 <!--END_SECTION:snake-->
--->
+
 
 ---
 
