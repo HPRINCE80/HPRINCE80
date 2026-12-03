@@ -1,8 +1,4 @@
-<!--
-  Portfolio README for HPRINCE80
-  Rainbow theme. snake.yml + metrics.yml remain untouched (snake markers kept below).
-  Placeholders inside <!-- TODO --> comments: fill them in, then remove the comment tags.
--->
+
  
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,16:FF7F00,33:FFFF00,50:00FF00,66:00BFFF,83:8A2BE2,100:FF1493&height=220&section=header&text=Prince%20Yaduvanshi&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20LLM%20App%20Builder&descSize=18&descAlignY=62" alt="Header banner" />
