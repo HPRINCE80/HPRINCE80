@@ -1,7 +1,7 @@
 <!--
   Portfolio README for HPRINCE80
   Rainbow theme. snake.yml + metrics.yml remain untouched (snake markers kept below).
-  Placeholders inside <!-- TODO --> 
+-->
 <div align="center">
   <img src="https://i.imgur.com/1ZvVkDc.gif" alt="Banner" width="100%" />
 
@@ -16,16 +16,13 @@
   <a href="https://hprince80.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/prince-yaduvanshi-a99b71354/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:princeyaduvanshi226@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <!-- TODO: add LeetCode / Codeforces badge so the DSA claim is verifiable
-  <a href="https://leetcode.com/u/YOUR_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  -->
 </div>
 
 ---
 
 ### 👋 About
 
-B.Tech Computer Science undergrad at **<!-- TODO: college name -->Dr. Abdul Kalam Technical University, Lucknow** (2024–2028).
+B.Tech Computer Science undergrad at **Dr. Abdul Kalam Technical University, Lucknow** (2024–2028), based in **Noida, Uttar Pradesh, India**.
 
 I build full-stack apps end to end: auth, real-time sync, LLM calls, Docker, and a live URL at the end. Everything below is deployed, so you can click it instead of taking my word for it.
 
@@ -37,9 +34,9 @@ I build full-stack apps end to end: auth, real-time sync, LLM calls, Docker, and
 
 | | |
 |---|---|
-| 🤖 **LLM / RAG / AI agents** | Building on the Gemini API: from "call the model" to workflows that retrieve, reason and act |
-| ⚡ **Next.js App Router + Server Actions** | Moving my React projects to server-first rendering |
-| 🏗️ **System design** | Studying how my apps would scale beyond a single Render instance |
+| 🤖 **LLM / RAG / AI agents** | Building agent workflows and retrieval systems, including work on Open Agent |
+| ⚡ **MERN + full-stack apps** | Shipping responsive dashboards and real-world web applications |
+| 🏗️ **System design** | Studying how applications scale beyond a single deployment instance |
 | 🌍 **Open source** | Contributing to real-world projects and building products, not tutorials |
 
 ---
@@ -51,7 +48,6 @@ I build full-stack apps end to end: auth, real-time sync, LLM calls, Docker, and
     <td width="50%" valign="top">
       <h3>🤖 AI Resume Interview App</h3>
       <p>Analyses a resume against a job description and returns AI interview feedback. Google OAuth + JWT auth.</p>
-      <!-- TODO: add one impact line (speed, users, etc.) -->
       <p><code>React 19</code> <code>Node.js</code> <code>MongoDB</code> <code>Gemini API</code> <code>Docker</code></p>
       <a href="https://resumechecker-1-vsad.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=render&logoColor=white" alt="Live demo" /></a>
       <a href="https://github.com/HPRINCE80/Resumechecker"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
@@ -68,17 +64,15 @@ I build full-stack apps end to end: auth, real-time sync, LLM calls, Docker, and
     <td width="50%" valign="top">
       <h3>🔄 Real-time Collaborative Editor</h3>
       <p>Multi-user code editor with synchronised real-time updates and containerised deployment.</p>
-      <!-- TODO: add one line on how sync works / concurrent users tested -->
       <p><code>React</code> <code>Node.js</code> <code>Socket.io</code> <code>Docker</code></p>
       <a href="https://real-time-collaborative-nraj.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=render&logoColor=white" alt="Live demo" /></a>
       <a href="https://github.com/HPRINCE80/Real-time-Collaborative"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>💼 Job Portal Application</h3>
-      <p>Role-based hiring platform for job seekers and recruiters, with voice search, JWT auth and 15+ REST APIs.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></p>
-      <!-- TODO: replace with the direct repo URL -->
-      <a href="https://github.com/HPRINCE80"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+      <h3>🕸️ Open Agent</h3>
+      <p>Exploring agentic workflows and integrations across client and server applications.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Docker</code></p>
+      <a href="https://github.com/HPRINCE80/open-agent"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
     </td>
   </tr>
 </table>
@@ -121,7 +115,6 @@ I build full-stack apps end to end: auth, real-time sync, LLM calls, Docker, and
 <!--START_SECTION:snake-->
 <img src="https://raw.githubusercontent.com/HPRINCE80/HPRINCE80/output/snake.svg" alt="Contribution snake" />
 <!--END_SECTION:snake-->
-
 
 ---
 
