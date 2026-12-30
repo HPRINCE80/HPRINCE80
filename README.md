@@ -79,6 +79,31 @@ I build full-stack apps end to end: auth, real-time sync, LLM calls, Docker, and
 
 ---
 
+### 🤝 Open Source Contributions
+
+I contribute by opening focused issues, discussing implementation details, and submitting reviewed pull requests.
+
+| Activity | Contribution |
+|---|---|
+| **Issue created** | [#139 — Allow attaching files to chat messages](https://github.com/ankurdotio/open-agent/issues/139) |
+| **Issue created** | [#1 — Add input validation for material rate and quantity](https://github.com/HPRINCE80/metalrates/issues/1) |
+| **PR merged** | [#351 — Add `analyze_table` tool for pasted CSV data](https://github.com/ankurdotio/open-agent/pull/351) |
+| **PR merged** | [#195 — Accept one plain-text attachment on chat messages](https://github.com/ankurdotio/open-agent/pull/195) |
+| **PR merged** | [#111 — Limit tool calls per assistant reply](https://github.com/ankurdotio/open-agent/pull/111) |
+
+<details>
+<summary><b>Contribution workflow</b></summary>
+
+1. Open or find an issue and describe the problem, expected behavior, and proposed approach.
+2. Fork the repository and create a focused branch.
+3. Implement the change, add tests when applicable, and keep the pull request small.
+4. Reference the issue in the PR description and document configuration or migration changes.
+5. Address review feedback; after approval, the maintainers merge the PR.
+
+</details>
+
+---
+
 ### 🛠️ Stack
 
 <p>
